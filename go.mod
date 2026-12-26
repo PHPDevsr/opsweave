@@ -3,7 +3,7 @@ module github.com/PHPDevsr/opsweave
 go 1.27.4
 
 require (
-	github.com/urfave/cli/v3 v3.15.2
+	github.com/urfave/cli/v3 v3.16.2
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/sys v0.51.0
 	modernc.org/sqlite v1.64.0
